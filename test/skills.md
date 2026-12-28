@@ -18,3 +18,4 @@
 
 - Si cambia un contrato funcional, actualiza el caso de referencia y la prueba
   correspondiente en el mismo cambio.
+- Si encuentras nuevos archivos en la carpeta de fuctions, determina a que flujo funcional corresponde, valida si tiene test asociados y crea los test correspondientes si fuera el caso junto con su automatizacion.
