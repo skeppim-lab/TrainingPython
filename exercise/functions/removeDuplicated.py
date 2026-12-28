@@ -9,13 +9,12 @@ def removeDuplicated(lst):
     Returns:
     list: A new list with duplicates removed.
     """
+    unique_values = []
     for ele in lst:
-        ele_occurrences = lst.count(ele)
-        if ele_occurrences >= 2: ##remove duplicates if the element occurs more than once
-            for i in range(ele_occurrences - 1):
-                lst.remove(ele)
-    lst.sort() 
-    return lst
+        if ele not in unique_values:
+            unique_values.append(ele)
+    unique_values.sort()
+    return unique_values
 ##only for educational purposes, the correct way is List(set(lst))
 ##set helps to remove duplicates from the list and then we convert 
 # it back to a list using the list() function, because set() returns
